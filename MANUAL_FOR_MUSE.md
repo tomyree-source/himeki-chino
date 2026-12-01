@@ -4,10 +4,11 @@
 
 ## サイトの構成
 
-- 公開URL： https://tomyree-source.github.io/sites/himeki-chino/
-- 実体は単一ファイル `index.html`（約3.3MB、画像はbase64埋め込み）＋ `sitemap.xml` の2ファイルだけです。
-- 置き場所は GitHub リポジトリ `tomyree-source/sites` の `himeki-chino` フォルダで、GitHub Pages で公開されています。
-- あなたは共同管理者として招待されたGitHubアカウントで作業します。他のフォルダ（他の店舗・サイト）は姫木整体療術茅野店とは無関係です。**`himeki-chino` フォルダ以外は絶対に変更しないでください。**
+- 公開URL（公式アドレス）： https://tomyree-source.github.io/himeki-chino/
+- 実体は単一ファイル `index.html`（約3.3MB、画像はbase64埋め込み）＋ `sitemap.xml` ＋ `assets/photo-cats-sign.png`（SNSシェア用の看板写真）です。
+- 置き場所は GitHub リポジトリ `tomyree-source/himeki-chino`（姫木専用）のルートで、GitHub Pages で公開されています。
+- あなたは共同管理者として招待されたGitHubアカウント（himeki-seitai-chino）で作業します。作業するのはこの専用リポジトリだけです。
+- 旧アドレス https://tomyree-source.github.io/sites/himeki-chino/ は、新アドレスへの案内（自動転送）ページになっています。旧アドレス側は222工房が管理しているので、変更しないでください。
 
 ## 事実情報（勝手に変えないこと）
 
@@ -22,6 +23,7 @@
 - 公式LINE：https://line.me/R/ti/p/@cak8244d （@cak8244d）
 - 公式ブログ：https://ameblo.jp/f2-wanko/
 - Facebook：https://www.facebook.com/himekiseitai/
+- リンクまとめ（lit.link）：https://lit.link/himekiseitai （Instagram等のリンク集。よく似た lit.link/himeki は別人のページなので使わないこと）
 - Googleマップ：https://www.google.com/maps/search/?api=1&query=%E5%A7%AB%E6%9C%A8%E6%95%B4%E4%BD%93%E7%99%82%E8%A1%93%E8%8C%85%E9%87%8E%E5%BA%97
 
 ## 文面のルール
@@ -29,6 +31,7 @@
 - 効能を断定しないこと。「治る」「必ず改善する」「効果は絶大」など、結果の保証や病気の治療をうたう表現は書かない。お悩みの提示、施術の目的・目指す状態、体感の表現は書いてよい。
 - 確認できていない事実（駐車場の有無、資格、口コミの内容など）を新たに書き足さない。
 - 「顔」は丁寧表記で「お顔」と書く（例：お顔のケア、お顔まわり、お顔の操作）。ただしメニュー名の「整顔操法」「整顔」は固有名詞なのでそのままにする。
+- 「体の〜」は丁寧表記で「お身体の〜」と書く（例：お身体の状態、お身体のバランス、お身体の様子）。店長の表記ルールとして全ページで統一されている。
 - 口コミは本文を転載しない。現在の表示は「Googleの口コミ ★5.0（29件）・2026年11月時点」のサマリー＋Googleマップへのリンクのみ。数字を変えるときは、Googleマップで現在の評価を実際に確認してからにする。
 
 ## 変更の手順
@@ -41,13 +44,18 @@
    - ファーストビューの並び（店名→主写真→料金チップ→電話／LINEボタン）
    - 猫モチーフのアニメーション（足跡 paw-step、尻尾 tail-wag）と `prefers-reduced-motion` 対応
    - 写真の表示（人物・猫の顔が見切れない表示のままにする。直すときは画像ではなく表示側を調整する）
-3. 公開は GitHub の `himeki-chino` フォルダへ、ファイル名 `index.html` のまま「Add file → Upload files」で上書きコミットする。
+3. 公開は GitHub の専用リポジトリ `tomyree-source/himeki-chino` のルートへ、ファイル名 `index.html` のまま「Add file → Upload files」で上書きコミットする。
    - 既存ファイルを先に削除しない。ファイル名のリネームをしない。Webエディタ（github.dev 等）で大きなファイルを開いて編集しない（空ファイル化する事故があるため）。
-4. 公開の確認（必須）：数分待ってから https://tomyree-source.github.io/sites/himeki-chino/ を実際に開き、(a)変更した箇所が反映されていること、(b)ページ全体が崩れていないこと、を確認する。ファイルサイズが想定（約3.3MB）と大きく違わないことも目安にする。確認できていない変更を「完了」と報告しない。
+   - canonical・og:url・構造化データのURLは新公式アドレス（https://tomyree-source.github.io/himeki-chino/）で統一されている。書き換えるときは旧アドレスに戻さないこと。
+4. 公開の確認（必須）：数分待ってから https://tomyree-source.github.io/himeki-chino/ を実際に開き、(a)変更した箇所が反映されていること、(b)ページ全体が崩れていないこと、を確認する。ファイルサイズが想定（約3.3MB）と大きく違わないことも目安にする。確認できていない変更を「完了」と報告しない。
 
 ## お知らせの追加
 
 臨時休業などのお知らせは、既存のお知らせ表示の形式に合わせて追加し、期間が過ぎたら外す。日付は西暦・曜日まで正確に書く（曜日はカレンダーで確認する）。
+
+## 記事ページを作るとき
+
+現在このサイトは単一ページ構成で、記事ページはありません。今後コラム等の記事ページを追加する場合は、共通仕様 `~/workspace/qc/share-buttons-spec-2026-11-27.md` に従ってSNSシェアボタンを付けてください（トップページは対象外です）。
 
 ## 困ったとき
 
